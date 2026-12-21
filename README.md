@@ -32,6 +32,7 @@ Everything runs locally. Nothing is uploaded.
 - [ ] UI, feature-set, implementation expansions and improvements for better results
 - [ ] Going back to editing settings on the main settings page and then trying to return to project doesn't work
  - [ ] As much options as possible (grey out/make unselectable the ones that are not applicable) should be able to be changed while remaining in the same PMV project.
+- [ ] "Projects" page that shows all projects in a user-set "Projects" directory and uses a "At a Glance" style widget for each project quickly relaying music used, source clips locations, settings (brief and concise)
 
 ## Run it
 
