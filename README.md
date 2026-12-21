@@ -14,10 +14,12 @@ Everything runs locally. Nothing is uploaded.
 - [ ] Be able to preview what change you are making when adjusting clip timestamp, live
 - [ ] Timeline should show clip frames, not just boxes
 - [ ] Better engine to determine cuts that compliment musicality of song(s) selected using deeper audio analysis
+  - [ ] Use synced (per word if possible) lyrics and information about the song (if available) to make edits/cuts extra impactful
 - [ ] Clips re-appear, strange repetitive clip picking behaviour
 - [ ] Allow editing aspects of "detected" PMV structure
 - [ ] Allow merging clip(s)/cut(s) and changing length of a clip irrespective of determined beat/cut place
 - [ ] NSFW visual engine to "see" and "set" what the content of each clip is
+  - [ ] Filter out/only include certain content (only select clips showing faces/no zoomed up genitals shots)
 - [ ] Per-audio mute option
 - [ ] Slow motion and frame-gen whenever needed.
 - [ ] Color/Image Filters (B&W, posterize etc.)
@@ -28,6 +30,8 @@ Everything runs locally. Nothing is uploaded.
 - [ ] Set folders for "types (acts)" of pre-categorized content that can then be segmented into the PMV
 - [ ] Horizontal Tabbed Layout instead of vertical
 - [ ] UI, feature-set, implementation expansions and improvements for better results
+- [ ] Going back to editing settings on the main settings page and then trying to return to project doesn't work
+ - [ ] As much options as possible (grey out/make unselectable the ones that are not applicable) should be able to be changed while remaining in the same PMV project.
 
 ## Run it
 
