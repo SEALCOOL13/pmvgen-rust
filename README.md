@@ -40,6 +40,7 @@ Everything runs locally. Nothing is uploaded.
 - [ ] Add skip info to .pmvproject file.
 - [ ] Framerate, add "equal to highest source clip FPS"
 - [ ] Test whether every button/UI element works as it's intended to.
+- [ ] Delete redundant code/branches in repo and update from upstream and fill out missing features compared to original web version
 
 
 ## Run it
