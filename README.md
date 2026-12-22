@@ -16,6 +16,7 @@ Everything runs locally. Nothing is uploaded.
 - [ ] Better engine to determine cuts that compliment musicality of song(s) selected using deeper audio analysis
   - [ ] Use synced (per word if possible) lyrics and information about the song (if available) to make edits/cuts extra impactful
 - [ ] Clips re-appear, strange repetitive clip picking behaviour
+  - [ ] Never repeat back to back same clip unless explicitly stated (using a setting option yet to be implemented) especially when working with just one long source clip.
 - [ ] Allow editing aspects of "detected" PMV structure
 - [ ] Allow merging clip(s)/cut(s) and changing length of a clip irrespective of determined beat/cut place
 - [ ] NSFW visual engine to "see" and "set" what the content of each clip is
@@ -33,6 +34,12 @@ Everything runs locally. Nothing is uploaded.
 - [ ] Going back to editing settings on the main settings page and then trying to return to project doesn't work
  - [ ] As much options as possible (grey out/make unselectable the ones that are not applicable) should be able to be changed while remaining in the same PMV project.
 - [ ] "Projects" page that shows all projects in a user-set "Projects" directory and uses a "At a Glance" style widget for each project quickly relaying music used, source clips locations, settings (brief and concise)
+- [ ] Strictly respect "skip" boundaries
+- [ ] Allow "skipping" middle time ranges
+ - [ ] Visual seek skip setting, (start, end, drag for range in middle of video)
+- [ ] Add skip info to .pmvproject file.
+- [ ] Framerate, add "equal to highest source clip FPS"
+
 
 ## Run it
 
