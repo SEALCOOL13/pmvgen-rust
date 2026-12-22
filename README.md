@@ -39,6 +39,7 @@ Everything runs locally. Nothing is uploaded.
  - [ ] Visual seek skip setting, (start, end, drag for range in middle of video)
 - [ ] Add skip info to .pmvproject file.
 - [ ] Framerate, add "equal to highest source clip FPS"
+- [ ] Test whether every button/UI element works as it's intended to.
 
 
 ## Run it
